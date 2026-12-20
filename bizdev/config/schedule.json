@@ -1,0 +1,14 @@
+{
+  "timezone": "Europe/Berlin",
+  "weekly": [
+    {"cron": "0 5 * * 1", "job": "plan-week", "note": "Master-Agent Wochenplanung"},
+    {"cron": "0 6 * * 1", "job": "research onlybar", "depends_on": "plan-week"},
+    {"cron": "0 7 * * 1", "job": "research seamlessbio", "depends_on": "plan-week"},
+    {"cron": "0 8 * * 1", "job": "research seamlessrep", "depends_on": "plan-week"},
+    {"cron": "0 9 * * 1", "job": "research seamlesspage", "depends_on": "plan-week"},
+    {"cron": "0 17 * * 5", "job": "report", "note": "Konsolidierter Wochenreport"}
+  ],
+  "weekdays": [
+    {"cron": "0 8 * * 1-5", "job": "daily"}
+  ]
+}

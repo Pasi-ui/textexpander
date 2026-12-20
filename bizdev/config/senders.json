@@ -1,0 +1,7 @@
+{
+  "_note": "Keine Zugangsdaten hier speichern. credentials_env nennt nur Namen von Umgebungsvariablen. Signaturen/Mailboxen sind im Repo nicht vorhanden und muessen vom Inhaber eingetragen werden (siehe docs/BLOCKERS.md).",
+  "seamlessbio": {"from_name": "", "from_email": "", "signature": "", "credentials_env": "SMTP_SEAMLESSBIO", "forbidden_brand_mentions": ["SeamlessRep", "SeamlessPage", "OnlyBar"], "configured": false},
+  "seamlessrep": {"from_name": "", "from_email": "", "signature": "", "credentials_env": "SMTP_SEAMLESSREP", "forbidden_brand_mentions": ["SeamlessBio", "SeamlessPage", "OnlyBar"], "configured": false},
+  "seamlesspage": {"from_name": "", "from_email": "", "signature": "", "credentials_env": "SMTP_SEAMLESSPAGE", "forbidden_brand_mentions": ["SeamlessBio", "SeamlessRep", "OnlyBar"], "configured": false},
+  "onlybar": {"from_name": "", "from_email": "", "signature": "", "credentials_env": "SMTP_ONLYBAR", "forbidden_brand_mentions": ["SeamlessBio", "SeamlessRep", "SeamlessPage"], "configured": false}
+}

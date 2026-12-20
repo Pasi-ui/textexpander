@@ -1,0 +1,39 @@
+{
+  "timezone": "Europe/Berlin",
+  "cross_business_cooldown_days": 90,
+  "min_score_for_qualified": 60,
+  "weekly_cost_cap_eur": {"seamlessbio": 50, "seamlessrep": 30, "seamlesspage": 40, "onlybar": 40},
+  "businesses": {
+    "seamlessbio": {
+      "label": "SeamlessBio", "website": "https://seamlessbio.de",
+      "weekly_target": 50, "initial_target": 100, "research_slot": "Mon 07:00",
+      "required_product_tag": true,
+      "signals": {"funding_round": 15, "new_lab_site": 10, "job_posting_cell_culture": 15, "clinical_program": 15, "publication_matching_product": 20, "second_source_potential": 20, "new_production_capacity": 15, "sme_short_decision_path": 10},
+      "forbidden_offer_terms": ["Filtrationsplatte", "filter plate", "Standardzellkulturmedium"],
+      "country_entities": {"CH": ["SeamlessBio", "Seamless Bio GmbH"], "default": ["SeamlessBio"]}
+    },
+    "seamlessrep": {
+      "label": "SeamlessRep", "website": "https://seamlessrep.com", "website_verified": false,
+      "weekly_target": 30, "initial_target": 50, "research_slot": "Mon 08:00",
+      "required_product_tag": true,
+      "signals": {"no_dach_sales_org": 20, "weak_germany_presence": 15, "seeking_distributors": 20, "international_expansion": 10, "eu_trade_fair": 10, "product_launch": 10, "funding_round": 10, "intl_sales_job_posting": 15, "new_production_capacity": 5, "passive_distributor_model": 15},
+      "forbidden_offer_terms": ["OEM", "Distributor"],
+      "conflict_check_clients": ["CelluPro"]
+    },
+    "seamlesspage": {
+      "label": "SeamlessPage", "website": "https://seamlesspage.de",
+      "weekly_target": 50, "initial_target": 100, "research_slot": "Mon 09:00",
+      "required_product_tag": true,
+      "signals": {"verified_outdated_design": 15, "verified_no_landingpages": 15, "verified_weak_mobile": 15, "verified_missing_structured_data": 10, "verified_no_cta_or_inquiry_flow": 15, "verified_no_multilingual": 10, "verified_poor_navigation": 10, "verified_weak_seo_basics": 10},
+      "requires_verified_problem_urls": true
+    },
+    "onlybar": {
+      "label": "OnlyBar", "website": "",
+      "weekly_target": 150, "initial_target": 200, "research_slot": "Mon 06:00",
+      "required_product_tag": true,
+      "signals": {"employees_50_500": 20, "employees_500_plus": 15, "has_field_service": 10, "shift_or_production_site": 15, "employee_benefits_page": 20, "bgm_program": 20, "region_passau_niederbayern": 15, "region_bayern": 8},
+      "fixed_prices_eur": {"protein_bar": 1.35},
+      "price_unknown_products": ["beef_jerky"]
+    }
+  }
+}
